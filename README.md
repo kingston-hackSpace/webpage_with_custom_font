@@ -22,6 +22,8 @@ upload your font files to the same folder as the webpage. Add the following code
 
 This will link the font file to the style sheet.
 
+<hr>
+
 TASK1:
 Add a font that you have made to a webpage showcasing your new font like a specimin page. 
 
